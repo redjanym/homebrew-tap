@@ -3,28 +3,28 @@
 class Dan < Formula
   desc "Voice bridge between you and AI coding agents like Claude Code and Codex"
   homepage "https://github.com/redjanym/dan"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/redjanym/dan/releases/download/v0.1.1/dan_0.1.1_darwin_arm64.tar.gz"
-      sha256 "3bca29523614a704e3d32731adac9c799e6b9e9e996077c2753f0cdfda889db1"
+      url "https://github.com/redjanym/dan/releases/download/v0.1.2/dan_0.1.2_darwin_arm64.tar.gz"
+      sha256 "0844b16874c01a2bd7d6e4cc906bfcd10c9c684b81d204aff61c749df3868b23"
     end
     on_intel do
-      url "https://github.com/redjanym/dan/releases/download/v0.1.1/dan_0.1.1_darwin_amd64.tar.gz"
-      sha256 "f691132a6bd9ef720e9045459214d79273299d3f84786e0233cda988b756287f"
+      url "https://github.com/redjanym/dan/releases/download/v0.1.2/dan_0.1.2_darwin_amd64.tar.gz"
+      sha256 "5a9ba167fb13e9b86e2de1c055ba27b773d1055740d20c7b946db538cff8a57d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/redjanym/dan/releases/download/v0.1.1/dan_0.1.1_linux_arm64.tar.gz"
-      sha256 "73fd497714a12a1cc2e57189fbf7b197089528f082a5fbe5d8b273d4cecee2cf"
+      url "https://github.com/redjanym/dan/releases/download/v0.1.2/dan_0.1.2_linux_arm64.tar.gz"
+      sha256 "ffa8e67b120b1446d87436be5cd061513567cb82cd8c7ad69f1d619c83943861"
     end
     on_intel do
-      url "https://github.com/redjanym/dan/releases/download/v0.1.1/dan_0.1.1_linux_amd64.tar.gz"
-      sha256 "b08992391d51868ffbf43d802fbc76967290e97cbb3a15d8c37e205274fdd40c"
+      url "https://github.com/redjanym/dan/releases/download/v0.1.2/dan_0.1.2_linux_amd64.tar.gz"
+      sha256 "15cf3c20b87d19b33601419d3dde3d94641d6886094c355f67dca0114b726058"
     end
   end
 
